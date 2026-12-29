@@ -1,0 +1,7 @@
+newmtl red
+Ka 1 0 0
+Kd 1 0 0
+Ks 0 0 0
+Ns 10
+d 1
+map_Kd tex.png

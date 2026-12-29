@@ -1,0 +1,9 @@
+project: savantenvs/osgverse
+target: fuzz_3dtiles_header
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_3dtiles_header/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_3dtiles_header
+    libfuzzer: true
+    timeout: 5

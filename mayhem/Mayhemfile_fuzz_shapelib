@@ -1,0 +1,9 @@
+project: savantenvs/osgverse
+target: fuzz_shapelib
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_shapelib/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_shapelib
+    libfuzzer: true
+    timeout: 5

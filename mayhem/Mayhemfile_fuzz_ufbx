@@ -1,0 +1,9 @@
+project: savantenvs/osgverse
+target: fuzz_ufbx
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ufbx/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ufbx
+    libfuzzer: true
+    timeout: 5

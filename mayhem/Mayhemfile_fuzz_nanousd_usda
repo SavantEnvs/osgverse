@@ -1,0 +1,9 @@
+project: savantenvs/osgverse
+target: fuzz_nanousd_usda
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_nanousd_usda/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_nanousd_usda
+    libfuzzer: true
+    timeout: 5

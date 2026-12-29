@@ -1,0 +1,9 @@
+project: savantenvs/osgverse
+target: fuzz_tinyexr
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_tinyexr/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tinyexr
+    libfuzzer: true
+    timeout: 5

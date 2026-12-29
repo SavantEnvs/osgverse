@@ -1,0 +1,9 @@
+project: savantenvs/osgverse
+target: fuzz_stbi
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_stbi/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_stbi
+    libfuzzer: true
+    timeout: 5

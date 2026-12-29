@@ -1,0 +1,12 @@
+; FBX 7.4.0 project file
+FBXHeaderExtension:  {
+	FBXVersion: 7400
+}
+Objects:  {
+	Model: 1000, "Model::Cube", "Mesh" {
+		Version: 232
+	}
+}
+Connections:  {
+	C: "OO",1000,0
+}
